@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="shopping.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+      <div class="title">
+         <div class="title-next">
+            <p style="color: white; font-size: 25px;"><img class="logo" src="dish.png">FAST FOOD</p>
+            <div><img class="shop" src="grocery-store.png"  onclick="toggleCart()" alt=""></div>
+            <span id="cart-count">0</span>
+         </div>
+      </div>
+       
+      <div class="body">
+      <div class="body-next">
+      <div class="topic">
+         <h1 style="font-size: 30px;">Discover the best food</h1><br>
+      </div>
+      <div class="image">
+       <div class="one">
+        <div>
+          <img src="tikka.jpg" alt="img1" class="fimg">
+          <p class="fname">Chicken tikka</p>
+          <p class="fprice">Rs:180</p>
+          <div class="cart">
+            <img  class="icon" src="grocery-store.png"  alt="">
+          </div>
+         </div>
+       </div>
+    <div class="one">
+        <div>
+        <img src="lolipop.jpg" alt="img2" class="fimg">
+        <p class="fname">Chicken lolipop</p>
+        <p class="fprice">Rs:150</p>
+         <div class="cart">
+           <img class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="sandwich.jpg" alt="img3" class="fimg">
+        <p class="fname">Sandwich</p>
+        <p class="fprice">Rs:80</p>
+         <div class="cart">
+           <img  class="icon" src="grocery-store.png"   alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="salad.jpg" alt="img4" class="fimg">
+        <p class="fname">Veg salad</p>
+        <p class="fprice">Rs:45</p>
+         <div class="cart">
+           <img class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="biriyani.jpg" alt="img5" class="fimg">
+        <p class="fname">Chicken biriyani</p>
+        <p class="fprice">Rs:200</p>
+         <div class="cart">
+           <img  class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="pizza.avif" alt="img6" class="fimg">
+        <p class="fname">Pizza</p>
+        <p class="fprice">Rs:230</p>
+         <div class="cart">
+           <img  class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="burger.jpg" alt="img7" class="fimg">
+        <p class="fname">Burger</p>
+        <p class="fprice">Rs:120</p>
+         <div class="cart">
+           <img  class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="cake.jpg" alt="img8" class="fimg">
+        <p class="fname">Chocolate cake</p>
+        <p class="fprice">Rs:30</p>
+         <div class="cart">
+           <img  class="icon" src="grocery-store.png" alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="chicken 65.jpg" alt="img9" class="fimg">
+        <p class="fname">Chicken 65</p>
+        <p class="fprice">Rs:70</p>
+         <div class="cart">
+           <img class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="download.jpg" alt="img10" class="fimg">
+        <p class="fname">Noodles</p>
+        <p class="fprice">Rs:100</p>
+         <div class="cart">
+           <img  class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="naan.jpg" alt="img11" class="fimg">
+        <p class="fname">Butter naan</p>
+        <p class="fprice">Rs:60</p>
+         <div class="cart">
+           <img  class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    <div class="one">
+        <div>
+        <img src="panneer.jpg" alt="img12" class="fimg">
+        <p class="fname">Panneer butter masala</p>
+        <p class="fprice">Rs:145</p>
+        <div class="cart">
+           <img  class="icon" src="grocery-store.png"  alt="">
+        </div>
+        </div>
+    </div>
+    </div>
+    <br>
+    </div>
+    </div>
+    </div> 
+
+    <div class="page" id="page">
+        <center><div class="ptitle"><h2>Cart items</h2></div></center>
+        <svg id="delbtn" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="m9.75 9.75 4.5 4.5m0-4.5-4.5 4.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+</svg>
+        <div class="panelinfo">
+        <div id="panel"></div>
+        <div class="all"><p >Total:<span class="total">Rs.0</span></p></div>
+        <button class="btn" onclick="place()">Place Order</button>
+        </div>
+    </div>
+    
+   <script src="shopping.js"></script>
+</body>
+</html>
